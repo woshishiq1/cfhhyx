@@ -58,21 +58,21 @@ xn--b6gac.eu.org
 
 # 来源: https://raw.githubusercontent.com/woshishiq1/Senflare-IP/refs/heads/main/Senflare-Pro.txt
 # 来源: https://raw.githubusercontent.com/ymyuuu/IPDB/refs/heads/main/BestCF/bestcfv6.txt
-2606:4700:0:b5ea:af12:9730:d9c9:2bd
-2606:4700::fe:3aae:da84
-2606:4700:0:a700:81d5:5f5a:841f:f876
-2606:4700:0:b530:c29b:a30e:c7af:fab0
-2606:4700::639
-2606:4700:0:a700:81d5:ef5c:3ab9:def0
-2606:4700:0:b530:c268:2581:996d:e479
-2606:4700:0:2c:186d:6d8c:b78f:4d5f
-2606:4700:0:a7a2:6c17:a9f6:b416:bd54
-2606:4700:0:2c:cd62:ecff:d45b:9afb
+2606:4700:e:8371:e6b:3c72:da3c:8344
+2606:4700:e:83e7:baff:976:5aaf:ed93
+2606:4700:0:f4:b0ed:a4dd:1b64:4cf5
+2606:4700:e:8371:a814:9770:ff90:cbe0
+2606:4700:0:f4:1f9b:ac74:bf9d:6816
+2606:4700:e:8371:a8b5:7645:1c9c:606a
+2606:4700:e:83e7:cee8:b5eb:a29c:19d3
+2606:4700:0:f4:b0ed:a4dd:1b7f:b5ba
+2606:4700::ae:8e7a:3313
+2606:4700:e:83e7:ba50:2880:bc89:8069
 
 # 来源: https://addressesapi.090227.xyz/cmcc-ipv6
-[2606:4700:3036:ef:3f32:a9c6:39c4:9ae3]#CMCC-IPV6
+[2606:4700:3036:0:a36a:4a23:4a60:9f3f]#CMCC-IPV6
 [2606:4700:3036:0:a36a:4af2:65e7:a0d6]#CMCC-IPV6
 [2606:4700:3036:ef:3f32:9601:b705:e94b]#CMCC-IPV6
-[2606:4700:3036:ef:95e:7a29:2ccc:d331]#CMCC-IPV6
-[2606:4700:3036:0:a36a:4a23:4a60:9f3f]#CMCC-IPV6
-[2606:4700:3036:ef:92f:be51:8695:9fc5]#CMCC-IPV6
+[2606:4700:3036:ef:db9e:eecc:caef:9d4a]#CMCC-IPV6
+[2606:4700:3036:6ed4:260:e3e9:a48c:8437]#CMCC-IPV6
+[2606:4700:3036:0:a36a:4a94:8d40:c92c]#CMCC-IPV6
