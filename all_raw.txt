@@ -58,16 +58,15 @@ xn--b6gac.eu.org
 
 # 来源: https://raw.githubusercontent.com/woshishiq1/Senflare-IP/refs/heads/main/Senflare-Pro.txt
 # 来源: https://raw.githubusercontent.com/ymyuuu/IPDB/refs/heads/main/BestCF/bestcfv6.txt
-2606:4700:0:fc15:c0c8:476d:f607:414
-2606:4700::febb:de99:f8c0
-2606:4700:0:33:28ed:7329:732e:6e37
-2606:4700:0:e7:76bb:839:e9cb:ea57
-2606:4700::2082:9d39:ae2:e8f8
+2606:4700:0:9c3:cd02:2ffa:5328:a059
+2606:4700::dafa:7c88:3dca:62c9
+2606:4700::c92:4bf6:529:440f
+2606:4700::bb09:b159
+2606:4700::db:9b39:b953:7e06
+2606:4700:0:97f:6e46:b1cd:8b75:9524
+2606:4700:0:9c3:d7b2:e978:5b0d:bcbf
+2606:4700:0:9c3:cdd1:a4c1:4a85:d5af
+2606:4700:0:97f:8b0a:87dc:370c:e6bd
+2606:4700:0:955:9384:5f17:3b97:c701
 
 # 来源: https://addressesapi.090227.xyz/cmcc-ipv6
-[2606:4700:3036:6ed4:e1ed:36:7204:2031]#CMCC-IPV6
-[2606:4700:3036:0:a36a:4af2:65e7:a0d6]#CMCC-IPV6
-[2606:4700:3036:6ed4:ffdf:f2ba:820b:ed5c]#CMCC-IPV6
-[2606:4700:3036:6ed4:ffdf:15bf:7d77:5f52]#CMCC-IPV6
-[2606:4700:3036:0:a36a:4a94:8d40:c92c]#CMCC-IPV6
-[2606:4700:3036:6ed4:260:e367:c3d4:d3bb]#CMCC-IPV6
